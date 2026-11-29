@@ -389,6 +389,16 @@ const PODCAST_HISTORY = [
     "video_file": "podcast_ep38_20261128_093859.mp4",
     "thumbnail_file": "thumb_ep38_20261128_093859.jpg",
     "platform": "Local"
+  },
+  {
+    "episode": 39,
+    "topic": "L’Art de Régler les Conflits Sans Gagner : Construire une Paix Durable en Couple",
+    "date": "2026-11-29T09:55:25.503967",
+    "duration_sec": 1292.65,
+    "duration_min": 21.54,
+    "video_file": "podcast_ep39_20261129_094006.mp4",
+    "thumbnail_file": "thumb_ep39_20261129_094006.jpg",
+    "platform": "Local"
   }
 ];
 if (typeof module !== 'undefined' && module.exports) { module.exports = PODCAST_HISTORY; }
