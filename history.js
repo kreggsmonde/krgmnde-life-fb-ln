@@ -399,6 +399,16 @@ const PODCAST_HISTORY = [
     "video_file": "podcast_ep39_20261129_094006.mp4",
     "thumbnail_file": "thumb_ep39_20261129_094006.jpg",
     "platform": "Local"
+  },
+  {
+    "episode": 40,
+    "topic": "L’Art de Ralentir la Tension : Quand le Stress Prend le Contrôle du Couple",
+    "date": "2026-11-30T11:08:59.958122",
+    "duration_sec": 1249.81,
+    "duration_min": 20.83,
+    "video_file": "podcast_ep40_20261130_105011.mp4",
+    "thumbnail_file": "thumb_ep40_20261130_105011.jpg",
+    "platform": "Local"
   }
 ];
 if (typeof module !== 'undefined' && module.exports) { module.exports = PODCAST_HISTORY; }
