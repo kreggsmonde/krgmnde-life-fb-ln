@@ -408,5 +408,15 @@
     "video_file": "podcast_ep40_20261130_105011.mp4",
     "thumbnail_file": "thumb_ep40_20261130_105011.jpg",
     "platform": "Local"
+  },
+  {
+    "episode": 41,
+    "topic": "L’Art de Négocier le Temps : Quand l’Amour a des Rythmes Différents",
+    "date": "2026-12-01T18:46:09.330596",
+    "duration_sec": 1289.1,
+    "duration_min": 21.48,
+    "video_file": "podcast_ep41_20261201_182559.mp4",
+    "thumbnail_file": "thumb_ep41_20261201_182559.jpg",
+    "platform": "Local"
   }
 ]
