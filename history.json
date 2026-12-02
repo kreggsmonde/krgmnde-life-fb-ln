@@ -418,5 +418,15 @@
     "video_file": "podcast_ep41_20261201_182559.mp4",
     "thumbnail_file": "thumb_ep41_20261201_182559.jpg",
     "platform": "Local"
+  },
+  {
+    "episode": 42,
+    "topic": "L’Art de Réapaiser Après une Déception : Transformer la Blessure en Demande d’Amour",
+    "date": "2026-12-02T23:56:55.405659",
+    "duration_sec": 1323.23,
+    "duration_min": 22.05,
+    "video_file": "podcast_ep42_20261202_233643.mp4",
+    "thumbnail_file": "thumb_ep42_20261202_233643.jpg",
+    "platform": "Local"
   }
 ]
