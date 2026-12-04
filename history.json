@@ -428,5 +428,15 @@
     "video_file": "podcast_ep42_20261202_233643.mp4",
     "thumbnail_file": "thumb_ep42_20261202_233643.jpg",
     "platform": "Local"
+  },
+  {
+    "episode": 43,
+    "topic": "L’Art de Sortir de la Rancune : Transformer la Blessure en Exigence d’Amour",
+    "date": "2026-12-04T03:03:31.253661",
+    "duration_sec": 1312.04,
+    "duration_min": 21.87,
+    "video_file": "podcast_ep43_20261204_024343.mp4",
+    "thumbnail_file": "thumb_ep43_20261204_024343.jpg",
+    "platform": "Local"
   }
 ]
