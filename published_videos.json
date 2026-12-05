@@ -438,5 +438,15 @@
     "video_file": "podcast_ep43_20261204_024343.mp4",
     "thumbnail_file": "thumb_ep43_20261204_024343.jpg",
     "platform": "Local"
+  },
+  {
+    "episode": 44,
+    "topic": "L’Art de Demander sans Se Manier : Quand l’Amour Devient Claquant ou Silencieux",
+    "date": "2026-12-05T10:15:02.872855",
+    "duration_sec": 1319.72,
+    "duration_min": 22.0,
+    "video_file": "podcast_ep44_20261205_095859.mp4",
+    "thumbnail_file": "thumb_ep44_20261205_095859.jpg",
+    "platform": "Local"
   }
 ]
