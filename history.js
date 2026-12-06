@@ -449,6 +449,16 @@ const PODCAST_HISTORY = [
     "video_file": "podcast_ep44_20261205_095859.mp4",
     "thumbnail_file": "thumb_ep44_20261205_095859.jpg",
     "platform": "Local"
+  },
+  {
+    "episode": 45,
+    "topic": "L’Art de Reconnaître le Besoin Derrière la Colère : Revenir au Cœur sans S’écraser",
+    "date": "2026-12-06T09:58:15.877968",
+    "duration_sec": 1283.19,
+    "duration_min": 21.39,
+    "video_file": "podcast_ep45_20261206_094151.mp4",
+    "thumbnail_file": "thumb_ep45_20261206_094151.jpg",
+    "platform": "Local"
   }
 ];
 if (typeof module !== 'undefined' && module.exports) { module.exports = PODCAST_HISTORY; }
