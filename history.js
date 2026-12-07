@@ -459,6 +459,16 @@ const PODCAST_HISTORY = [
     "video_file": "podcast_ep45_20261206_094151.mp4",
     "thumbnail_file": "thumb_ep45_20261206_094151.jpg",
     "platform": "Local"
+  },
+  {
+    "episode": 46,
+    "topic": "L’Art de Demander l’Affection qui Manque : Recevoir, sans Exiger",
+    "date": "2026-12-07T11:07:35.265130",
+    "duration_sec": 1312.55,
+    "duration_min": 21.88,
+    "video_file": "podcast_ep46_20261207_104744.mp4",
+    "thumbnail_file": "thumb_ep46_20261207_104744.jpg",
+    "platform": "Local"
   }
 ];
 if (typeof module !== 'undefined' && module.exports) { module.exports = PODCAST_HISTORY; }
