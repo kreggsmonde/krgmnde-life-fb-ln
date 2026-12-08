@@ -468,5 +468,15 @@
     "video_file": "podcast_ep46_20261207_104744.mp4",
     "thumbnail_file": "thumb_ep46_20261207_104744.jpg",
     "platform": "Local"
+  },
+  {
+    "episode": 47,
+    "topic": "L’Art de Retrouver la Joie du Lien : Reconstruire la Tendresse Quand l’Ordinaire S’Installe",
+    "date": "2026-12-08T12:55:59.966017",
+    "duration_sec": 1304.82,
+    "duration_min": 21.75,
+    "video_file": "podcast_ep47_20261208_123752.mp4",
+    "thumbnail_file": "thumb_ep47_20261208_123752.jpg",
+    "platform": "Local"
   }
 ]
