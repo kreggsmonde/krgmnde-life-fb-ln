@@ -479,6 +479,16 @@ const PODCAST_HISTORY = [
     "video_file": "podcast_ep47_20261208_123752.mp4",
     "thumbnail_file": "thumb_ep47_20261208_123752.jpg",
     "platform": "Local"
+  },
+  {
+    "episode": 48,
+    "topic": "L’Art de Retrouver sa Boussole Intérieure : Quand l’Amour Devient Trop (et Comment Revenir à ce qui Vous Vient)",
+    "date": "2026-12-09T14:18:27.753966",
+    "duration_sec": 1335.97,
+    "duration_min": 22.27,
+    "video_file": "podcast_ep48_20261209_135757.mp4",
+    "thumbnail_file": "thumb_ep48_20261209_135757.jpg",
+    "platform": "Local"
   }
 ];
 if (typeof module !== 'undefined' && module.exports) { module.exports = PODCAST_HISTORY; }
