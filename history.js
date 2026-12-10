@@ -489,6 +489,16 @@ const PODCAST_HISTORY = [
     "video_file": "podcast_ep48_20261209_135757.mp4",
     "thumbnail_file": "thumb_ep48_20261209_135757.jpg",
     "platform": "Local"
+  },
+  {
+    "episode": 49,
+    "topic": "L’Art de Parler d’Amour quand on a peur : Transformer l’appréhension en proximité",
+    "date": "2026-12-10T16:32:08.237838",
+    "duration_sec": 1275.56,
+    "duration_min": 21.26,
+    "video_file": "podcast_ep49_20261210_161130.mp4",
+    "thumbnail_file": "thumb_ep49_20261210_161130.jpg",
+    "platform": "Local"
   }
 ];
 if (typeof module !== 'undefined' && module.exports) { module.exports = PODCAST_HISTORY; }
