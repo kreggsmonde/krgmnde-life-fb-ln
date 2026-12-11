@@ -498,5 +498,15 @@
     "video_file": "podcast_ep49_20261210_161130.mp4",
     "thumbnail_file": "thumb_ep49_20261210_161130.jpg",
     "platform": "Local"
+  },
+  {
+    "episode": 50,
+    "topic": "L’Art de Rester Vrai dans le Confort : Quand on N’ose Plus Dire ce Dont on a Besoin",
+    "date": "2026-12-11T17:37:52.774123",
+    "duration_sec": 1260.78,
+    "duration_min": 21.01,
+    "video_file": "podcast_ep50_20261211_172422.mp4",
+    "thumbnail_file": "thumb_ep50_20261211_172422.jpg",
+    "platform": "Local"
   }
 ]
