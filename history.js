@@ -509,6 +509,16 @@ const PODCAST_HISTORY = [
     "video_file": "podcast_ep50_20261211_172422.mp4",
     "thumbnail_file": "thumb_ep50_20261211_172422.jpg",
     "platform": "Local"
+  },
+  {
+    "episode": 51,
+    "topic": "Les Secrets de l'Attachement Émotionnel",
+    "date": "2026-12-12T16:32:43.555238",
+    "duration_sec": 1270.91,
+    "duration_min": 21.18,
+    "video_file": "podcast_ep51_20261212_161730.mp4",
+    "thumbnail_file": "thumb_ep51_20261212_161730.jpg",
+    "platform": "Local"
   }
 ];
 if (typeof module !== 'undefined' && module.exports) { module.exports = PODCAST_HISTORY; }
