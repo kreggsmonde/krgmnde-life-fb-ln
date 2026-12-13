@@ -519,6 +519,16 @@ const PODCAST_HISTORY = [
     "video_file": "podcast_ep51_20261212_161730.mp4",
     "thumbnail_file": "thumb_ep51_20261212_161730.jpg",
     "platform": "Local"
+  },
+  {
+    "episode": 52,
+    "topic": "L’Art de Réparer par la Bienveillance : Quand on Se Fait du Mal pour Être Aimé",
+    "date": "2026-12-13T15:29:23.541168",
+    "duration_sec": 1289.05,
+    "duration_min": 21.48,
+    "video_file": "podcast_ep52_20261213_151634.mp4",
+    "thumbnail_file": "thumb_ep52_20261213_151634.jpg",
+    "platform": "Local"
   }
 ];
 if (typeof module !== 'undefined' && module.exports) { module.exports = PODCAST_HISTORY; }
