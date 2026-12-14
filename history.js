@@ -529,6 +529,16 @@ const PODCAST_HISTORY = [
     "video_file": "podcast_ep52_20261213_151634.mp4",
     "thumbnail_file": "thumb_ep52_20261213_151634.jpg",
     "platform": "Local"
+  },
+  {
+    "episode": 53,
+    "topic": "L’Art de Recalibrer le Désir : Quand l’Intimité Se Décale, Sans Se Quitter",
+    "date": "2026-12-14T16:58:33.749124",
+    "duration_sec": 1335.37,
+    "duration_min": 22.26,
+    "video_file": "podcast_ep53_20261214_163813.mp4",
+    "thumbnail_file": "thumb_ep53_20261214_163813.jpg",
+    "platform": "Local"
   }
 ];
 if (typeof module !== 'undefined' && module.exports) { module.exports = PODCAST_HISTORY; }
