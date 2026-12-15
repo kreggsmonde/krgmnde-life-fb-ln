@@ -539,6 +539,16 @@ const PODCAST_HISTORY = [
     "video_file": "podcast_ep53_20261214_163813.mp4",
     "thumbnail_file": "thumb_ep53_20261214_163813.jpg",
     "platform": "Local"
+  },
+  {
+    "episode": 54,
+    "topic": "L’Art de Mettre des Limites Tendres : Dire Non Sans Abîmer le Lien",
+    "date": "2026-12-15T21:18:11.523486",
+    "duration_sec": 1302.28,
+    "duration_min": 21.7,
+    "video_file": "podcast_ep54_20261215_210043.mp4",
+    "thumbnail_file": "thumb_ep54_20261215_210043.jpg",
+    "platform": "Local"
   }
 ];
 if (typeof module !== 'undefined' && module.exports) { module.exports = PODCAST_HISTORY; }
