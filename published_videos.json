@@ -548,5 +548,15 @@
     "video_file": "podcast_ep54_20261215_210043.mp4",
     "thumbnail_file": "thumb_ep54_20261215_210043.jpg",
     "platform": "Local"
+  },
+  {
+    "episode": 55,
+    "topic": "L’Art de Revenir au Concret : Quand l’Intimité S’Effiloche et qu’on ne Sait Plus Comment Aimer",
+    "date": "2026-12-16T13:13:57.838773",
+    "duration_sec": 1295.8,
+    "duration_min": 21.6,
+    "video_file": "podcast_ep55_20261216_130039.mp4",
+    "thumbnail_file": "thumb_ep55_20261216_130039.jpg",
+    "platform": "Local"
   }
 ]
