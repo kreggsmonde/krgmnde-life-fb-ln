@@ -558,5 +558,15 @@
     "video_file": "podcast_ep55_20261216_130039.mp4",
     "thumbnail_file": "thumb_ep55_20261216_130039.jpg",
     "platform": "Local"
+  },
+  {
+    "episode": 56,
+    "topic": "L’Art de Dire « Je T’ai Besoin » : Transformer l’Insécurité en Demande d’Amour",
+    "date": "2026-12-17T08:13:05.064348",
+    "duration_sec": 1337.58,
+    "duration_min": 22.29,
+    "video_file": "podcast_ep56_20261217_075610.mp4",
+    "thumbnail_file": "thumb_ep56_20261217_075610.jpg",
+    "platform": "Local"
   }
 ]
