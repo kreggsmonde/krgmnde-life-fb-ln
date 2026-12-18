@@ -569,6 +569,16 @@ const PODCAST_HISTORY = [
     "video_file": "podcast_ep56_20261217_075610.mp4",
     "thumbnail_file": "thumb_ep56_20261217_075610.jpg",
     "platform": "Local"
+  },
+  {
+    "episode": 57,
+    "topic": "L’Art de Demander de l’Aide en Couple : Sortir du Solo Affectif",
+    "date": "2026-12-18T07:46:01.944543",
+    "duration_sec": 1314.06,
+    "duration_min": 21.9,
+    "video_file": "podcast_ep57_20261218_073314.mp4",
+    "thumbnail_file": "thumb_ep57_20261218_073314.jpg",
+    "platform": "Local"
   }
 ];
 if (typeof module !== 'undefined' && module.exports) { module.exports = PODCAST_HISTORY; }
