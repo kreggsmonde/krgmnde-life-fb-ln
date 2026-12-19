@@ -579,6 +579,16 @@ const PODCAST_HISTORY = [
     "video_file": "podcast_ep57_20261218_073314.mp4",
     "thumbnail_file": "thumb_ep57_20261218_073314.jpg",
     "platform": "Local"
+  },
+  {
+    "episode": 58,
+    "topic": "L’Art de Ne Plus Confondre « Être Silencieux » et « Être Sécurisé »",
+    "date": "2026-12-19T07:27:44.210039",
+    "duration_sec": 1275.54,
+    "duration_min": 21.26,
+    "video_file": "podcast_ep58_20261219_071517.mp4",
+    "thumbnail_file": "thumb_ep58_20261219_071517.jpg",
+    "platform": "Local"
   }
 ];
 if (typeof module !== 'undefined' && module.exports) { module.exports = PODCAST_HISTORY; }
