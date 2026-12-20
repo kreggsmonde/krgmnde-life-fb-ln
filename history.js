@@ -589,6 +589,16 @@ const PODCAST_HISTORY = [
     "video_file": "podcast_ep58_20261219_071517.mp4",
     "thumbnail_file": "thumb_ep58_20261219_071517.jpg",
     "platform": "Local"
+  },
+  {
+    "episode": 59,
+    "topic": "L’Art de Dire « Je Me Calme » : Revenir au Lien quand l’Émotion S’Embrase",
+    "date": "2026-12-20T07:44:12.990604",
+    "duration_sec": 1255.4,
+    "duration_min": 20.92,
+    "video_file": "podcast_ep59_20261220_072421.mp4",
+    "thumbnail_file": "thumb_ep59_20261220_072421.jpg",
+    "platform": "Local"
   }
 ];
 if (typeof module !== 'undefined' && module.exports) { module.exports = PODCAST_HISTORY; }
