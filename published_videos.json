@@ -598,5 +598,15 @@
     "video_file": "podcast_ep59_20261220_072421.mp4",
     "thumbnail_file": "thumb_ep59_20261220_072421.jpg",
     "platform": "Local"
+  },
+  {
+    "episode": 60,
+    "topic": "L’Art de Dire « Je Choisis de Comprendre » : Désamorcer Sans S’Effacer",
+    "date": "2026-12-21T08:28:37.821095",
+    "duration_sec": 1288.4,
+    "duration_min": 21.47,
+    "video_file": "podcast_ep60_20261221_080839.mp4",
+    "thumbnail_file": "thumb_ep60_20261221_080839.jpg",
+    "platform": "Local"
   }
 ]
