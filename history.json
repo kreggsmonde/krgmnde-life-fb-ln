@@ -608,5 +608,15 @@
     "video_file": "podcast_ep60_20261221_080839.mp4",
     "thumbnail_file": "thumb_ep60_20261221_080839.jpg",
     "platform": "Local"
+  },
+  {
+    "episode": 61,
+    "topic": "L’Art de Guérir la Déception : Transformer « Ce n’était pas toi » en « Je peux te rejoindre »",
+    "date": "2026-12-22T08:34:40.730584",
+    "duration_sec": 1303.93,
+    "duration_min": 21.73,
+    "video_file": "podcast_ep61_20261222_081502.mp4",
+    "thumbnail_file": "thumb_ep61_20261222_081502.jpg",
+    "platform": "Local"
   }
 ]
