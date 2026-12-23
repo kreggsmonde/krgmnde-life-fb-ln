@@ -619,6 +619,16 @@ const PODCAST_HISTORY = [
     "video_file": "podcast_ep61_20261222_081502.mp4",
     "thumbnail_file": "thumb_ep61_20261222_081502.jpg",
     "platform": "Local"
+  },
+  {
+    "episode": 62,
+    "topic": "L’Art de Se Réconcilier avec Soi d’Abord : Apaiser le Couple sans s’Oublier",
+    "date": "2026-12-23T08:23:44.032556",
+    "duration_sec": 1352.99,
+    "duration_min": 22.55,
+    "video_file": "podcast_ep62_20261223_080501.mp4",
+    "thumbnail_file": "thumb_ep62_20261223_080501.jpg",
+    "platform": "Local"
   }
 ];
 if (typeof module !== 'undefined' && module.exports) { module.exports = PODCAST_HISTORY; }
