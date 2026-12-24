@@ -628,5 +628,15 @@
     "video_file": "podcast_ep62_20261223_080501.mp4",
     "thumbnail_file": "thumb_ep62_20261223_080501.jpg",
     "platform": "Local"
+  },
+  {
+    "episode": 63,
+    "topic": "L’Art de Dire « Je ne peux pas » : Poser un Non Sécurisant sans Rupture du Lien",
+    "date": "2026-12-24T08:19:51.064536",
+    "duration_sec": 1262.36,
+    "duration_min": 21.04,
+    "video_file": "podcast_ep63_20261224_080347.mp4",
+    "thumbnail_file": "thumb_ep63_20261224_080347.jpg",
+    "platform": "Local"
   }
 ]
