@@ -638,5 +638,15 @@
     "video_file": "podcast_ep63_20261224_080347.mp4",
     "thumbnail_file": "thumb_ep63_20261224_080347.jpg",
     "platform": "Local"
+  },
+  {
+    "episode": 64,
+    "topic": "L’Art de Demander une Étreinte Émotionnelle : Dire « Reste » sans Tout Contrôler",
+    "date": "2026-12-25T08:40:05.824134",
+    "duration_sec": 1291.09,
+    "duration_min": 21.52,
+    "video_file": "podcast_ep64_20261225_082226.mp4",
+    "thumbnail_file": "thumb_ep64_20261225_082226.jpg",
+    "platform": "Local"
   }
 ]
