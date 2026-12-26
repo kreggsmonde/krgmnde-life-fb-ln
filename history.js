@@ -649,6 +649,16 @@ const PODCAST_HISTORY = [
     "video_file": "podcast_ep64_20261225_082226.mp4",
     "thumbnail_file": "thumb_ep64_20261225_082226.jpg",
     "platform": "Local"
+  },
+  {
+    "episode": 65,
+    "topic": "L’Art de Demander la Proximité Doucement : Créer de la Sécurité Sans Harceler",
+    "date": "2026-12-26T08:11:57.583938",
+    "duration_sec": 1332.78,
+    "duration_min": 22.21,
+    "video_file": "podcast_ep65_20261226_075851.mp4",
+    "thumbnail_file": "thumb_ep65_20261226_075851.jpg",
+    "platform": "Local"
   }
 ];
 if (typeof module !== 'undefined' && module.exports) { module.exports = PODCAST_HISTORY; }
