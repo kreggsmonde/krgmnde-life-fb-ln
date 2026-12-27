@@ -659,6 +659,16 @@ const PODCAST_HISTORY = [
     "video_file": "podcast_ep65_20261226_075851.mp4",
     "thumbnail_file": "thumb_ep65_20261226_075851.jpg",
     "platform": "Local"
+  },
+  {
+    "episode": 66,
+    "topic": "L’Art de Demander la Clarté : Quand l’Amour Reste Flou (et Comment Le Rendre Stable)",
+    "date": "2026-12-27T08:15:03.940741",
+    "duration_sec": 1341.37,
+    "duration_min": 22.36,
+    "video_file": "podcast_ep66_20261227_075948.mp4",
+    "thumbnail_file": "thumb_ep66_20261227_075948.jpg",
+    "platform": "Local"
   }
 ];
 if (typeof module !== 'undefined' && module.exports) { module.exports = PODCAST_HISTORY; }
