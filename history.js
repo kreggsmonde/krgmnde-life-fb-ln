@@ -679,6 +679,16 @@ const PODCAST_HISTORY = [
     "video_file": "podcast_ep67_20261228_090414.mp4",
     "thumbnail_file": "thumb_ep67_20261228_090414.jpg",
     "platform": "Local"
+  },
+  {
+    "episode": 68,
+    "topic": "L’Art de Dire « Je T’Aime » autrement : Rendre l’Affection Audible quand les Signaux se Perdent",
+    "date": "2026-12-29T09:14:13.702101",
+    "duration_sec": 1286.03,
+    "duration_min": 21.43,
+    "video_file": "podcast_ep68_20261229_085802.mp4",
+    "thumbnail_file": "thumb_ep68_20261229_085802.jpg",
+    "platform": "Local"
   }
 ];
 if (typeof module !== 'undefined' && module.exports) { module.exports = PODCAST_HISTORY; }
