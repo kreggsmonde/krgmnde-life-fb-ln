@@ -688,5 +688,15 @@
     "video_file": "podcast_ep68_20261229_085802.mp4",
     "thumbnail_file": "thumb_ep68_20261229_085802.jpg",
     "platform": "Local"
+  },
+  {
+    "episode": 69,
+    "topic": "L’Art de Devenir un Refuge Sûr : Transformer la Peur d’Abandon en Présence",
+    "date": "2026-12-30T09:06:25.619523",
+    "duration_sec": 1263.8,
+    "duration_min": 21.06,
+    "video_file": "podcast_ep69_20261230_085034.mp4",
+    "thumbnail_file": "thumb_ep69_20261230_085034.jpg",
+    "platform": "Local"
   }
 ]
