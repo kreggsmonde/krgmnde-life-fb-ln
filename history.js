@@ -699,6 +699,16 @@ const PODCAST_HISTORY = [
     "video_file": "podcast_ep69_20261230_085034.mp4",
     "thumbnail_file": "thumb_ep69_20261230_085034.jpg",
     "platform": "Local"
+  },
+  {
+    "episode": 70,
+    "topic": "L’Art de Demander le Réassurance Qui Calme : Quand on a Besoin Sans S’Inquiéter",
+    "date": "2026-12-31T09:05:50.593511",
+    "duration_sec": 1258.74,
+    "duration_min": 20.98,
+    "video_file": "podcast_ep70_20261231_084927.mp4",
+    "thumbnail_file": "thumb_ep70_20261231_084927.jpg",
+    "platform": "Local"
   }
 ];
 if (typeof module !== 'undefined' && module.exports) { module.exports = PODCAST_HISTORY; }
