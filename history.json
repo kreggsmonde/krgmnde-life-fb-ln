@@ -708,5 +708,15 @@
     "video_file": "podcast_ep70_20261231_084927.mp4",
     "thumbnail_file": "thumb_ep70_20261231_084927.jpg",
     "platform": "Local"
+  },
+  {
+    "episode": 71,
+    "topic": "L’Art de Parler Quand On S’Accroche : Débloquer le Non-Dit et Relancer la Proximité",
+    "date": "2027-01-01T09:20:45.098182",
+    "duration_sec": 1338.47,
+    "duration_min": 22.31,
+    "video_file": "podcast_ep71_20270101_090332.mp4",
+    "thumbnail_file": "thumb_ep71_20270101_090332.jpg",
+    "platform": "Local"
   }
 ]
