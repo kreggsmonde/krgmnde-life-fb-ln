@@ -718,5 +718,15 @@
     "video_file": "podcast_ep71_20270101_090332.mp4",
     "thumbnail_file": "thumb_ep71_20270101_090332.jpg",
     "platform": "Local"
+  },
+  {
+    "episode": 72,
+    "topic": "L’Art de Sortir du « Tu Devrais » : Remplacer l’Attente Judicieuse par une Demande Vivante",
+    "date": "2027-01-02T08:57:26.184854",
+    "duration_sec": 1316.94,
+    "duration_min": 21.95,
+    "video_file": "podcast_ep72_20270102_084058.mp4",
+    "thumbnail_file": "thumb_ep72_20270102_084058.jpg",
+    "platform": "Local"
   }
 ]
